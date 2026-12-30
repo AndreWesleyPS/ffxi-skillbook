@@ -2,6 +2,8 @@
 
 The magic, job abilities, weapon skills and pet commands of the character in one book, to pin on the hotbar.
 
+<img src="docs/screenshots/skill-book.jpg" alt="The Skill Book on the Weapon Skills page" width="800">
+
 **L1 + Create (Back)** or `/skillbook` opens it.
 
 | Button | What it does |
