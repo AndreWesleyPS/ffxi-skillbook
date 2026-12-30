@@ -77,7 +77,7 @@ local function raise(name, want, now, open)
 
     if data == was[1] and (not want or now - was[2] < 0.4) then return end
     told[name], telling = { data, now }, true
-    pcall(function() AshitaCore:GetPluginManager():RaiseEvent(name, data, 1) end)
+    pcall(function() AshitaCore:GetPluginManager():RaiseEvent(name, data, #data) end)
     telling = false
 end
 
